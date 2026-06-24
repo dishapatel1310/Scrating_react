@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  background: #262626;
+  padding: 8px 0;
+}
+
+.header-container {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 22px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo-icon {
+  color: #82b440;
+  font-size: 26px;
+  margin-right: 6px;
+}
+
+.envato {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.market {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 300;
+  margin-left: 4px;
+}
+
+.buy-btn {
+  background: #82b440;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #6da02f;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 15px;
+  }
+
+  .envato {
+    font-size: 18px;
+  }
+
+  .market {
+    font-size: 16px;
+  }
+
+  .buy-btn {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .topbar {
+    padding: 10px 0;
+  }
+
+  .header-container {
+    padding: 0 10px;
+  }
+
+  .logo-icon {
+    font-size: 20px;
+  }
+
+  .envato {
+    font-size: 16px;
+  }
+
+  .market {
+    font-size: 14px;
+  }
+
+  .buy-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}

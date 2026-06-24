@@ -1,0 +1,177 @@
+.layout-section {
+  padding: 100px 20px;
+  background: #f8fafc;
+}
+
+.layout-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.layout-header {
+  max-width: 850px;
+  margin-bottom: 60px;
+}
+
+.layout-header h2 {
+  font-size: 3rem;
+  color: #0f172a;
+  margin-bottom: 25px;
+}
+
+.layout-header p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #64748b;
+}
+
+.layout-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* LEFT SIDE */
+
+.layout-list {
+  flex: 1;
+}
+
+.layout-card {
+  padding: 25px;
+  padding-bottom: 0px;
+  border-radius: 16px;
+  transition: 0.3s;
+}
+
+.layout-card h3 {
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.layout-card p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.active-layout {
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.active-layout h3 {
+  color: #5b4cf0;
+}
+
+/* RIGHT SIDE */
+
+.layout-preview {
+  flex: 1;
+}
+
+.layout-preview img {
+  width: 100%;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  padding-top: 50px;
+} 
+
+/* Sidebar */
+
+.sidebar {
+  width: 180px;
+  background: #f8fafc;
+  padding: 25px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.box {
+  height: 35px;
+  background: #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.menu {
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 30px;
+  margin-bottom: 25px;
+}
+
+.menu.active {
+  background: #5b4cf0;
+}
+
+/* Main Content */
+
+.main-content {
+  flex: 1;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-left {
+  width: 80px;
+  height: 18px;
+  background: #e5e7eb;
+  border-radius: 6px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-right div {
+  width: 60px;
+  height: 18px;
+  background: #e5e7eb;
+  border-radius: 6px;
+}
+
+.content-box {
+  margin: 35px;
+  height: 300px;
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+} 
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .layout-content {
+    flex-direction: column;
+  }
+
+  .layout-preview {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .layout-header h2 {
+    font-size: 2rem;
+  }
+
+  .layout-card h3 {
+    font-size: 1.5rem;
+  }
+
+
+  .sidebar {
+    width: 110px;
+    padding: 15px;
+  }
+
+}

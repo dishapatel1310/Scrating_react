@@ -1,0 +1,183 @@
+.elstar-hero {
+  min-height: 100vh;
+  padding-top: 60px;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed
+  );
+
+  color: white;
+}
+
+/* NAVBAR */
+
+.elstar-navbar {
+  width: 95%;
+  margin: auto;
+
+  padding: 25px 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.elstar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.elstar-logo {
+  width: 140px;
+  height: auto;
+  display: block;
+}
+
+.elstar-menu {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.elstar-menu li {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.dark {
+  background: linear-gradient(
+    135deg,
+    #111827,
+    #1f2937
+  );
+}
+
+.elstar-theme {
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.elstar-theme:hover {
+  transform: rotate(20deg);
+}
+
+/* HERO */
+
+.elstar-content {
+  width: 95%;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 50px;
+  padding: 40px 0 80px;
+}
+
+.elstar-left {
+  flex: 1;
+}
+
+.elstar-left h1 {
+  font-size: 5rem;
+  line-height: 1.1;
+  margin-bottom: 30px;
+}
+
+.elstar-left p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+.elstar-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.elstar-preview-btn {
+  background: #081128;
+  color: white;
+
+  border: none;
+  padding: 18px 40px;
+
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.elstar-template-btn {
+  background: transparent;
+  color: white;
+
+  border: 2px solid white;
+
+  padding: 18px 40px;
+  border-radius: 12px;
+
+  cursor: pointer;
+}
+
+.elstar-right {
+  flex: 1;
+}
+
+.elstar-right img {
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 20px;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+
+  .elstar-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .elstar-left h1 {
+    font-size: 3.5rem;
+  }
+
+  .elstar-buttons {
+    justify-content: center;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .elstar-navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .elstar-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .elstar-left h1 {
+    font-size: 2.5rem;
+  }
+
+  .elstar-buttons {
+    flex-direction: column;
+  }
+
+  .elstar-preview-btn,
+  .elstar-template-btn {
+    width: 100%;
+  }
+}

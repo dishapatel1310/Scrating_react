@@ -1,0 +1,164 @@
+.features-section {
+  /* padding-top: 200px; */
+  padding: 100px 40px;
+  background: #f5f5f5;
+}
+
+.features-title {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 100px;
+}
+
+.features-title h2 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.features-title p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 22px;
+  line-height: 1.8;
+  color: #64748b;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 35px 28px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 50%;
+  padding: 15px;
+  margin-bottom: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.feature-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 18px;
+}
+
+.feature-card p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #64748b;
+}
+
+.more-btn {
+  margin-top: 60px;
+  margin-bottom: 60px;
+  padding: 18px 50px;
+  font-size: 20px;
+  font-weight: 600;
+  border: 1px solid #d1d5db;
+  background: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.more-btn:hover {
+  background: #f8fafc;
+}
+
+/* ========== Laptop ========== */
+
+@media (max-width: 1200px) {
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ========== Tablet ========== */
+
+@media (max-width: 992px) {
+  .features-section {
+    padding: 80px 25px;
+  }
+
+  .features-header h2 {
+    font-size: 42px;
+  }
+
+  .features-header p {
+    font-size: 18px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========== Mobile ========== */
+
+@media (max-width: 768px) {
+  .features-section {
+    padding: 60px 20px;
+  }
+
+  .features-header h2 {
+    font-size: 34px;
+  }
+
+  .features-header p {
+    font-size: 16px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    padding: 25px;
+  }
+
+  .feature-card h3 {
+    font-size: 20px;
+  }
+
+  .feature-card p {
+    font-size: 16px;
+  }
+
+  .more-btn button {
+    width: 100%;
+    max-width: 300px;
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.footer-banner {
+  background: #f5f5f7;
+  padding: 50px 30px 15px;
+}
+
+.banner-container {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.banner-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 25px;
+}
+
+.banner-content p {
+  font-size: 20px;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.banner-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.demo-btn,
+.buy-btn {
+  border: none;
+  padding: 18px 40px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.demo-btn {
+  background: white;
+  border: 1px solid #d1d5db;
+  color: #334155;
+}
+
+.demo-btn:hover {
+  background: #f8fafc;
+}
+
+.buy-btn {
+  background: #5b4df5;
+  color: white;
+}
+
+.buy-btn:hover {
+  opacity: 0.9;
+}
+
+hr {
+  margin: 80px auto 10px;
+  border: none;
+  border-top: 1px solid #d7dce3;
+  max-width: 1400px;
+}
+
+.footer-bottom {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  width: 140px;
+  height: auto;
+  object-fit: contain;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .banner-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .banner-buttons {
+    margin-top: 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+  .banner-content h1 {
+    font-size: 32px;
+  }
+
+  .banner-content p {
+    font-size: 16px;
+  }
+
+  .banner-buttons {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .demo-btn,
+  .buy-btn {
+    width: 100%;
+  }
+
+  .logo-section span {
+    font-size: 28px;
+  }
+
+  .footer-bottom p {
+    font-size: 14px;
+  }
+}
